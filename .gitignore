@@ -1,0 +1,54 @@
+
+# Generated shortcuts
+*.lnk
+
+# Minecraft personal data
+/data/.minecraft/lastlogin
+/data/.minecraft/options.txt
+/data/.minecraft/optionsof.txt
+/data/.minecraft/saves/
+/data/.minecraft/screenshots/
+/data/.minecraft/stats/
+/data/.minecraft/logs/
+/data/.minecraft/crash-reports/
+/data/.minecraft/texturepacks/
+/data/.minecraft/servers.dat
+
+# Personal information
+/preservation/original
+
+# Automatically generated shortcut icon
+/preservation/assets/Minecraft.ico
+
+# Bundled Java runtime
+/java/
+
+# Distribution archives in root
+/*.zip
+/*.7z
+/*.rar
+
+# Temporary files and logs
+*.log
+*.tmp
+hs_err_pid*
+
+# Operating system files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Editor configuration
+.vscode/
+.idea/
+
+# Locally reconstructed game environment
+/data/.minecraft/bin/
+/data/.minecraft/resources/
+
+# Private historical archive
+/preservation/original/
+
+# Temporary testing backups
+/data/.minecraft/bin-backup/
+/data/.minecraft/resources-backup/
