@@ -66,7 +66,7 @@ FOLDER STRUCTURE
             Legacy libraries
             natives/
           resources/          Downloaded locally
-          saves/               Generated during gameplay
+          saves/              Generated during gameplay
       preservation/
         original/
           Minecraft.zip       Private archive only
@@ -125,7 +125,7 @@ The verifier is read-only, requires neither Java nor administrator privileges. I
 
 The public manifest covers Git-tracked files, excluding the checksum manifest itself. The private original ZIP and email screenshot, downloaded game files and assets, Java runtime, generated shortcut and icon, saved worlds, login information and mutable game settings are not tracked. Private archival copies may have separate manifests; the public manifest does not verify those additional files. Regenerate checksums after intentional changes, but verify existing checksums first if corruption is suspected. In particular, regenerate the manifest after replacing this README or changing the verification utility.
 
-To regenerate the public manifest, use a Git working copy (not an extracted GitHub ZIP). Git is required for regeneration, but not for ordinary verification. Open PowerShell, change to the installation root (for example, cd D:\MinecraftLegacy), and run:
+To regenerate the public manifest, use a Git working copy (not an extracted GitHub ZIP). Git is required for regeneration, but not for ordinary verification. Open PowerShell, change to the installation root (for example, cd C:\MinecraftLegacy), and run:
 
     git add -A
     git -c core.quotepath=false ls-files |
